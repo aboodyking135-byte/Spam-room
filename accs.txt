@@ -1,0 +1,64 @@
+{
+  "accounts": [
+    {
+      "uid": "4700140634",
+      "password": "JAF8PLQNZGYSE932RWAPI-DRA_GON",
+      "name": "DRAGONPO2"
+    },
+    {
+      "uid": "4700140853",
+      "password": "JAF8PLQNZGYSNLKDUGC0L-DRA_GON",
+      "name": "DRAGONXI7"
+    },
+    {
+      "uid": "4700140978",
+      "password": "JAF8PLQNZGYSGMU0NJU25-DRA_GON",
+      "name": "DRAGONW30"
+    },
+    {
+      "uid": "4700141786",
+      "password": "JAF8PLQNZGYSNGKQ1QKEJ-DRA_GON",
+      "name": "DRAGONNTH"
+    },
+    {
+      "uid": "4700141935",
+      "password": "JAF8PLQNZGYSAS7CFRFYD-DRA_GON",
+      "name": "DRAGONGVF"
+    },
+    {
+      "uid": "4700142019",
+      "password": "JAF8PLQNZGYSS8DEAM3MA-DRA_GON",
+      "name": "DRAGONGHE"
+    },
+    {
+      "uid": "4700142461",
+      "password": "JAF8PLQNZGYSAAIOLC6NJ-DRA_GON",
+      "name": "DRAGONZZV"
+    },
+    {
+      "uid": "4700142662",
+      "password": "JAF8PLQNZGYSTQ85ECDBO-DRA_GON",
+      "name": "DRAGONXC1"
+    },
+    {
+      "uid": "4700146737",
+      "password": "HSGAIWOKWBWMVD4PSVJ2-DRA_GON",
+      "name": "DRAGONYRU"
+    },
+    {
+      "uid": "4700147006",
+      "password": "HSGAIWOKWBWUTM81FXM8-DRA_GON",
+      "name": "DRAGONHC1"
+    },
+    {
+      "uid": "4700147208",
+      "password": "HSGAIWOKWBW2LOTJQHA5-DRA_GON",
+      "name": "DRAGONDX6"
+    },
+    {
+      "uid": "4700147409",
+      "password": "HSGAIWOKWBWYUKWNSNEK-DRA_GON",
+      "name": "DRAGONYLI"
+    }
+  ]
+}
